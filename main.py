@@ -12,6 +12,12 @@ Deterministic text.
 """
 import os
 
+# Revision pass: compressed to 969 of 1,000 characters by cutting
+# tool names — the formula must survive whichever generator the
+# creator owns. What could not be cut: verbatim anchor, reference
+# the sheet never the last shot, keyframe before motion, lip-sync
+# as its own pass. Those four rules are where consistency is won;
+# everything else is defaults a creator can tune.
 ENTRY = (
     "LOCK-THE-LOOK FORMULA (original character: Pip). "
     "1) SHEET: generate one reference sheet — front, 3/4 L/R, profile, "
